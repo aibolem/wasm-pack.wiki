@@ -1,5 +1,6 @@
 [Welcome to the wasm-pack wiki!](https://github.com/aibolem/wasm-pack/wiki/Home/)
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e0c48a9d-41ab-44e9-aac0-450f35cbaa5e" />
 
 
 https://github.com/aibolem/wasm-pack/releases/tag/v0.13.1
